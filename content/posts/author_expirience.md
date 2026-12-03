@@ -44,6 +44,10 @@ After this document stretched about ten pages, I began to write.
 When I began, I had no intentions for it to actually complete it. The only initial thing planned was the first chapter; to properally
 get my idea onto the page. But from there, <i> I never looked back. </i> <br><br>
 
+My novel was written differently to the typical dystopian novel, in the sense that it was based in the first person. This style was chosen
+as it was the most familar to me and could establish the most emotional experiences within the charecters (which is a segment that my
+novel heavily relied on to keep retention. <br> <br>
+
 The most enjoyable part of the enire process linking; brainstorming new ideas to bond the charecters, develop their personalities
 or take a few <i>off the board</i>. I'd say 80% of my scenes were thought of while writing, and those that wern't were modified in variation 
 in order to fit the context from the previous story. <br> <br>
@@ -59,16 +63,29 @@ or phrases that just "didn't sound right". Some days were difficult to get going
 
 ## Editing
 
-After finishing writing the main story
-I saught to do this untraditionally, with no outside assistance. 
-You would be suprised how many mistakes you will find. If you do plan to seek proffesional assistance, I would strongly advise you to
-look over the manuscript by yourself, so the editor will do a better job
-This is one of the few processes that help would have likely been appriciated.
+After finishing writing the main story, editing fell next in the things to do. I saught to do this untraditionally, 
+without outside assistance or professional help. Cooinsidentally, this entire challenging process was condensed into the least amount
+of time. <br> <br>
+
+Through my writing, I aimed to have as reduce the need of editing to a minimum, but you would be suprised how many mistakes you will find.
+Obversely, when I looked back I saw another thing: progress. Improvements in my style, flow, vocabulary, efficiency and descriptions.
+If you compared my first edit to the one that is printed on paper, the origional would appear unreadable. <br> <br>
+
+If you were to right a book I would suggest an editor. Even now, I still believe that my work would be greatly improved if I was looked over
+by an experienced proffesional. However, even without any personal experience with an editor, I would sugest doing at least one edit over
+your manuscript by yourself, so that the editor won't get a headache. <br> <br>
+
+This is one of the few processes that outsider help would have likely been appriciated, but it was justifiable with the limited budget.
 Actually, a heap of the editing was done <i> after </i> I the book was published.
 
 ## Formatting
 
-For typesetting the book, I used the free online formatter Reedsy.
+For typesetting the book, I used the free online formatter <a href="reedsy.com"> Reedsy. </a> This was the best outside
+
+
+{{< callout type="tip" >}}
+There is a 30 day free trial that you can activate without payment details
+{{< /callout >}}
 
 ## Cover Design
 Fivver freelancer.
@@ -111,10 +128,5 @@ The parts worth knowing about, in rough order of how often you will use them:
 - **A virtual resume** rendered rather than hand-written.
 
 `If you want, you can chack out the <a href="https://github.com/FinnOMahoney/finnomahoney.github.io"> Github </a> page for this website.`
-
-{{< callout type="tip" >}}
-Start from <a href="https://finnomahoney.github.io/"> Main Page </a>. It is the
-very first page where each note will be listed as a group.
-{{< /callout >}}
 
 -- <span class="accent">Finn O'Mahoney</span> --
