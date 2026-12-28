@@ -127,12 +127,12 @@ buildExpired = false
   # directory can be called anything as long as its _index.md sets the matching
   # `type`. The books section needs no param — nothing looks it up by name.
   certsSection = "certs"
-  resumePath = "/resume"
+  resumePath = "/contact"
   certsKicker = "example data"
   certHighlights = ["Professional", "Associate", "Foundations"]
   # Label on the About page's resume row. This demo ships no PDF, so it points
   # at the page rather than promising a download.
-  resumeLabel = "View resume"
+  resumeLabel = "View contact"
 
   # --- comments ------------------------------------------------------------
   # Off here on purpose: the demo's pitch is no third-party connections, and
@@ -172,9 +172,9 @@ buildExpired = false
     url = "/books/"
     weight = 30
   [[menu.main]]
-    identifier = "resume"
-    name = "Resume"
-    url = "/resume/"
+    identifier = "contact"
+    name = "Contact"
+    url = "/contact/"
     weight = 40
   [[menu.main]]
     identifier = "about"
