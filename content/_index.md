@@ -7,5 +7,5 @@
 # It points at the favicon: this demo site is a theme, not a person, so its
 # wordmark is the honest avatar. Swap it for a photo on a real site.
 portrait: "favicon.png"
+description: "The portfolio of Finn O'Mahoney, featuring published fiction, writing and independent creative projects."
 ---
-
